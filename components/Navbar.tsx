@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { buildWhatsAppHref, openWhatsApp } from "@/lib/whatsapp";
+import { TELEGRAM_URL, openTelegram } from "@/lib/telegram";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -24,7 +24,7 @@ export default function Navbar() {
         aria-label="Primary"
       >
         <a
-          href={buildWhatsAppHref("your books")}
+          href={TELEGRAM_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="font-display text-xl sm:text-2xl font-semibold tracking-wide text-sandal"
@@ -33,10 +33,10 @@ export default function Navbar() {
         </a>
 
         <button
-          onClick={() => openWhatsApp("your books")}
+          onClick={() => openTelegram()}
           className="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-sm font-medium text-brown-deep shadow-card transition-transform hover:-translate-y-0.5 hover:bg-gold-dark"
         >
-          Enquire on WhatsApp
+          Enquire on Telegram
         </button>
       </nav>
     </header>

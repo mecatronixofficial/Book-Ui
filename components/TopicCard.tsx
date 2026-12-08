@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { openWhatsApp } from "@/lib/whatsapp";
+import { openTelegram } from "@/lib/telegram";
 import type { Topic } from "@/data/topics";
 
 export default function TopicCard({
@@ -13,9 +13,9 @@ export default function TopicCard({
   return (
     <article className="page-corner group flex h-full flex-col overflow-hidden rounded-2xl border border-sandal-line bg-sandal-card shadow-card transition-shadow hover:shadow-card-hover">
       <button
-        onClick={() => openWhatsApp(title)}
+        onClick={() => openTelegram()}
         className="relative block h-40 w-full overflow-hidden text-left"
-        aria-label={`Ask about ${title} books on WhatsApp`}
+        aria-label={`Ask about ${title} books on Telegram`}
       >
         <Image
           src={image}
@@ -34,13 +34,13 @@ export default function TopicCard({
         </p>
         <div className="mt-4 flex flex-wrap gap-2.5">
           <button
-            onClick={() => openWhatsApp(title)}
+            onClick={() => openTelegram()}
             className="inline-flex items-center gap-1.5 rounded-full bg-brown px-4 py-2 text-xs font-medium text-sandal transition-transform hover:-translate-y-0.5"
           >
             Know More
           </button>
           <button
-            onClick={() => openWhatsApp(title)}
+            onClick={() => openTelegram()}
             className="inline-flex items-center gap-1.5 rounded-full border border-gold px-4 py-2 text-xs font-medium text-brown-deep transition-colors hover:bg-gold"
           >
             {ctaLabel}

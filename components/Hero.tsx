@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { openWhatsApp } from "@/lib/whatsapp";
+import { openTelegram } from "@/lib/telegram";
 import Reveal from "./Reveal";
 
 export default function Hero() {
@@ -28,12 +28,12 @@ export default function Hero() {
           <p className="mt-6 max-w-xl font-body text-base leading-relaxed text-brown-soft sm:text-lg">
             Explore useful book topics, reading resources and recommendations
             created for readers, students and knowledge seekers. Every
-            enquiry goes straight to a real conversation on WhatsApp.
+            enquiry goes straight to a real conversation on Telegram.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <button
-              onClick={() => openWhatsApp("your books")}
+              onClick={() => openTelegram()}
               className="group inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3.5 text-sm font-medium text-brown-deep shadow-card transition-transform hover:-translate-y-0.5 hover:bg-gold-dark"
             >
               Get !D
@@ -56,7 +56,7 @@ export default function Hero() {
             <div className="h-8 w-px bg-sandal-line" />
             <div>
               <p className="font-display text-2xl font-semibold text-brown-deep">24/7</p>
-              <p>WhatsApp support</p>
+              <p>Telegram support</p>
             </div>
           </div>
         </Reveal>
@@ -81,8 +81,8 @@ export default function Hero() {
           <div className="flex flex-col items-center justify-center gap-3 sm:gap-6">
             <button
               type="button"
-              onClick={() => openWhatsApp("your books")}
-              aria-label="Enquire on WhatsApp about this collection"
+              onClick={() => openTelegram()}
+              aria-label="Enquire on Telegram about this collection"
               className="page-corner group relative aspect-[16/6] w-full overflow-hidden rounded-2xl border border-sandal-line bg-sandal-card shadow-card "
             >
               <Image
@@ -95,8 +95,8 @@ export default function Hero() {
             </button>
             <button
               type="button"
-              onClick={() => openWhatsApp("your books")}
-              aria-label="Enquire on WhatsApp about this collection"
+              onClick={() => openTelegram()}
+              aria-label="Enquire on Telegram about this collection"
               className="page-corner group relative aspect-[7/5] w-full overflow-hidden rounded-2xl border border-sandal-line bg-sandal-card shadow-card "
             >
               <Image
@@ -111,10 +111,10 @@ export default function Hero() {
 
           <div className="mt-8 flex justify-center">
             <button
-              onClick={() => openWhatsApp("your books")}
+              onClick={() => openTelegram()}
               className="group inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3.5 text-sm font-medium text-brown-deep shadow-card transition-transform hover:-translate-y-0.5 hover:bg-gold-dark"
             >
-              Enquire on WhatsApp
+              Enquire on Telegram
               <span className="transition-transform group-hover:translate-x-1">
                 &rarr;
               </span>

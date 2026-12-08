@@ -2,15 +2,15 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import ReadingRibbon from "@/components/ReadingRibbon";
-import WhatsAppPage from "@/components/WhatsAppPage";
+import TelegramPage from "@/components/TelegramPage";
 
 export default function Home() {
   return (
-    <WhatsAppPage>
+    <TelegramPage>
       <Navbar />
       <main>
         <Hero />
       </main>
-    </WhatsAppPage>
+    </TelegramPage>
   );
 }

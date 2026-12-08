@@ -20,7 +20,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Ricebook & Play — Book Information, Guidance & Collections",
   description:
-    "Explore book topics, reading resources and recommendations for students, readers and institutions. Enquire instantly on WhatsApp — no shopping cart, just guidance.",
+    "Explore book topics, reading resources and recommendations for students, readers and institutions. Enquire instantly on Telegram — no shopping cart, just guidance.",
   keywords: [
     "book recommendations",
     "educational books",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Ricebook & Play — Book Information, Guidance & Collections",
     description:
-      "A premium digital library of book topics and guidance. Enquire on WhatsApp for any book-related question.",
+      "A premium digital library of book topics and guidance. Enquire on Telegram for any book-related question.",
     type: "website",
   },
 };

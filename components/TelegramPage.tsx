@@ -1,21 +1,21 @@
 "use client";
 
 import type { MouseEvent, ReactNode } from "react";
-import { openWhatsApp } from "@/lib/whatsapp";
+import { openTelegram } from "@/lib/telegram";
 
-type WhatsAppPageProps = {
+type TelegramPageProps = {
   children: ReactNode;
 };
 
-export default function WhatsAppPage({ children }: WhatsAppPageProps) {
+export default function TelegramPage({ children }: TelegramPageProps) {
   const handlePageClick = (event: MouseEvent<HTMLDivElement>) => {
     const target = event.target as HTMLElement;
 
-    // Buttons and links already have their own WhatsApp action. Let those
+    // Buttons and links already have their own Telegram action. Let those
     // handlers run without opening a duplicate tab.
     if (target.closest("button, a")) return;
 
-    openWhatsApp("your books");
+    openTelegram();
   };
 
   return (

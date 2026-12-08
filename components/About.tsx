@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { openWhatsApp } from "@/lib/whatsapp";
+import { openTelegram } from "@/lib/telegram";
 import Reveal from "./Reveal";
 import SpineDivider from "./SpineDivider";
 
@@ -11,7 +11,7 @@ const points = [
   "Personalised recommendations based on your interest",
   "Support for educational and academic resources",
   "Help with special or hard-to-find book enquiries",
-  "Direct, human support through WhatsApp",
+  "Direct, human support through Telegram",
 ];
 
 export default function About() {
@@ -52,7 +52,7 @@ export default function About() {
               Whether you&apos;re choosing a textbook, preparing for a
               competitive exam, picking a first story for your child, or
               simply looking for what to read next, we&apos;re here to guide
-              you — one conversation at a time, on WhatsApp.
+              you — one conversation at a time, on Telegram.
             </p>
 
             <ul className="mt-7 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -68,10 +68,10 @@ export default function About() {
             </ul>
 
             <button
-              onClick={() => openWhatsApp("your books")}
+              onClick={() => openTelegram()}
               className="mt-8 inline-flex items-center gap-2 rounded-full bg-brown px-6 py-3.5 text-sm font-medium text-sandal shadow-card transition-transform hover:-translate-y-0.5"
             >
-              Contact on WhatsApp
+              Contact on Telegram
               <span>&rarr;</span>
             </button>
           </Reveal>

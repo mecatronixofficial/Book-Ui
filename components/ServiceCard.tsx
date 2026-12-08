@@ -1,13 +1,13 @@
 "use client";
 
 import Image from "next/image";
-import { openWhatsApp } from "@/lib/whatsapp";
+import { openTelegram } from "@/lib/telegram";
 import type { Service } from "@/data/services";
 
 export default function ServiceCard({ title, description, image }: Service) {
   return (
     <article
-      onClick={() => openWhatsApp(title)}
+      onClick={() => openTelegram()}
       className="page-corner group flex h-full cursor-pointer flex-col overflow-hidden rounded-2xl border border-sandal-line bg-sandal shadow-card transition-shadow hover:shadow-card-hover"
     >
       <div className="relative h-40 w-full overflow-hidden">
@@ -29,11 +29,11 @@ export default function ServiceCard({ title, description, image }: Service) {
         <button
           onClick={(e) => {
             e.stopPropagation();
-            openWhatsApp(title);
+            openTelegram();
           }}
           className="mt-4 inline-flex w-fit items-center gap-2 rounded-full border border-gold px-4 py-2 text-xs font-medium text-brown-deep transition-colors hover:bg-gold"
         >
-          Ask on WhatsApp
+          Ask on Telegram
         </button>
       </div>
     </article>
